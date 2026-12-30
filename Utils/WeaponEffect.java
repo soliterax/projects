@@ -1,4 +1,5 @@
 package Utils;
+
 public class WeaponEffect implements IWeaponEffect{
     private int damage;
     private int turns;
