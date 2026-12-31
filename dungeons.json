@@ -1,0 +1,34 @@
+{
+  "dungeons": [
+    {
+      "id": 1,
+      "name": "Elementum Mahzeni",
+      "lore": "Elementumla kaplı bir mahzen",
+      "monsters": [
+        {
+          "name": "Balçık",
+          "max_hp": 10,
+          "max_mp": 0,
+          "level": 1,
+          "hp": 10,
+          "mp": 0
+        }
+      ],
+      "bosses": [
+        {
+          "name": "Haxtar",
+          "max_hp": -7,
+          "max_mp": 9999,
+          "level": 99,
+          "hp": -7,
+          "mp": 9999
+        }
+      ],
+      "totalFloors": 10,
+      "bossFloors": [
+        5,
+        10
+      ]
+    }
+  ]
+}

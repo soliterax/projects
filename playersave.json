@@ -1,0 +1,33 @@
+{
+  "weapon": {
+    "damage": 10,
+    "effect": [
+      {
+        "damage": 5,
+        "turns": 2
+      }
+    ],
+    "level": 1,
+    "item_name": "Taş Kılıç",
+    "item_id": "stone_sword",
+    "max_amount": 1,
+    "type": "Weapon",
+    "amount": 0
+  },
+  "armor": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "items": [],
+  "name": "Haxtar",
+  "max_hp": 100,
+  "max_mp": 10,
+  "level": 1,
+  "hp": 100,
+  "mp": 10
+}

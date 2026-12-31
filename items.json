@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "item_name": "Taş",
+      "item_id": "tas",
+      "max_amount": 999,
+      "type": "Material",
+      "amount": 0
+    },
+    {
+      "item_name": "Taş Kılıç",
+      "item_id": "stone_sword",
+      "max_amount": 1,
+      "type": "Weapon",
+      "amount": 0
+    }
+  ]
+}

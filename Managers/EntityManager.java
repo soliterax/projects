@@ -19,6 +19,9 @@ public class EntityManager {
         
     }
 
+    public ArrayList<Entity> getMonsters() {return monsters;}
+    public ArrayList<Entity> getBosses() {return bosses;}
+
     public void addMonster(Entity entity) {
         monsters.add(entity);
     }
