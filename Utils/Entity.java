@@ -34,6 +34,11 @@ public class Entity implements EntityAction{
     }
 
     @Override
+    public Damage damage() {
+        return null;
+    }
+
+    @Override
     public String toString() {
         return "Name=" + name + " | HP:" + hp + "/" + max_hp;
     }
